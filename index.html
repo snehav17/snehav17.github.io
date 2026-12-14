@@ -2,747 +2,282 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sneha Vishwakarma - Senior Financial Analyst specializing in FP&A, Finance Business Partnering and SaaS Revenue Analytics.">
-  <title>Sneha Vishwakarma | Finance & Analytics</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sneha Vishwakarma | Senior Financial Analyst | FP&A, Finance Business Partnering and SaaS Revenue Analytics">
+<title>Sneha Vishwakarma | Finance & Strategy</title>
 
-  <style>
-    :root {
-      --sage: #829783;
-      --sage-dark: #627B66;
-      --blue: #254765;
-      --cream: #F5F1E8;
-      --white: #FFFFFF;
-      --text: #35434A;
-      --muted: #718087;
-      --border: #E5E9E3;
-    }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      background: var(--cream);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1100px, 90%);
-      margin: auto;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(245,241,232,.96);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(12px);
-    }
-
-    nav {
-      min-height: 72px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .logo {
-      color: var(--blue);
-      font-weight: 800;
-      font-size: 1.25rem;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 23px;
-      list-style: none;
-      flex-wrap: wrap;
-      font-size: .88rem;
-      font-weight: 600;
-    }
-
-    .nav-links a:hover {
-      color: var(--sage-dark);
-    }
-
-    .hero {
-      padding: 110px 0 95px;
-      background:
-        radial-gradient(circle at 85% 20%, #dce5d9 0, transparent 30%),
-        var(--cream);
-    }
-
-    .eyebrow {
-      color: var(--sage-dark);
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: .78rem;
-      font-weight: 800;
-    }
-
-    h1 {
-      color: var(--blue);
-      font-size: clamp(2.8rem, 7vw, 5rem);
-      line-height: 1.08;
-      margin: 16px 0;
-      letter-spacing: -2px;
-    }
-
-    .tagline {
-      color: var(--sage-dark);
-      font-size: clamp(1.5rem, 3vw, 2.3rem);
-      font-weight: 750;
-      line-height: 1.3;
-      max-width: 850px;
-    }
-
-    .designation {
-      color: var(--blue);
-      font-size: 1.15rem;
-      font-weight: 700;
-      margin-top: 22px;
-    }
-
-    .hero-copy {
-      max-width: 760px;
-      margin: 20px 0 28px;
-      font-size: 1.06rem;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 13px 23px;
-      border-radius: 8px;
-      background: var(--blue);
-      color: white;
-      font-weight: 700;
-      margin: 5px 8px 5px 0;
-      transition: .2s;
-    }
-
-    .button:hover {
-      background: var(--sage-dark);
-      transform: translateY(-2px);
-    }
-
-    .button-outline {
-      background: transparent;
-      color: var(--blue);
-      border: 1.5px solid var(--blue);
-    }
-
-    section {
-      padding: 85px 0;
-      scroll-margin-top: 75px;
-    }
-
-    .white-section {
-      background: var(--white);
-    }
-
-    .section-label {
-      color: var(--sage-dark);
-      text-transform: uppercase;
-      font-weight: 800;
-      font-size: .76rem;
-      letter-spacing: 2.5px;
-    }
-
-    h2 {
-      color: var(--blue);
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      line-height: 1.2;
-      margin: 9px 0 24px;
-    }
-
-    .intro {
-      max-width: 800px;
-      font-size: 1.04rem;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
-      margin-top: 35px;
-    }
-
-    .card {
-      background: var(--white);
-      padding: 26px;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      transition: .2s;
-    }
-
-    .white-section .card {
-      background: var(--cream);
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      border-color: var(--sage);
-    }
-
-    .card h3 {
-      color: var(--blue);
-      font-size: 1.12rem;
-      margin-bottom: 10px;
-    }
-
-    .number {
-      color: var(--sage-dark);
-      font-weight: 800;
-      font-size: .85rem;
-      letter-spacing: 1px;
-      margin-bottom: 10px;
-    }
-
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      margin-top: 35px;
-    }
-
-    .metric {
-      background: var(--cream);
-      padding: 25px 18px;
-      border-radius: 13px;
-      border-bottom: 4px solid var(--sage);
-    }
-
-    .metric strong {
-      display: block;
-      color: var(--sage-dark);
-      font-size: 2.2rem;
-      line-height: 1.2;
-      margin-bottom: 10px;
-    }
-
-    .metric span {
-      font-size: .9rem;
-      font-weight: 650;
-    }
-
-    .tool-group {
-      margin-top: 26px;
-    }
-
-    .tool-group h3 {
-      color: var(--blue);
-      margin-bottom: 12px;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .tag {
-      background: #E8EEE6;
-      color: #355642;
-      border-radius: 30px;
-      padding: 8px 15px;
-      font-size: .9rem;
-      font-weight: 650;
-    }
-
-    .approach-card {
-      display: flex;
-      gap: 18px;
-      align-items: flex-start;
-    }
-
-    .approach-icon {
-      background: var(--sage);
-      color: white;
-      width: 43px;
-      height: 43px;
-      flex: 0 0 43px;
-      display: grid;
-      place-items: center;
-      border-radius: 12px;
-      font-weight: 800;
-    }
-
-    .education-item {
-      padding: 22px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .education-item:last-child {
-      border: none;
-    }
-
-    .education-item h3 {
-      color: var(--blue);
-      font-size: 1.1rem;
-    }
-
-    .status {
-      display: inline-block;
-      color: var(--sage-dark);
-      background: #E8EEE6;
-      padding: 4px 12px;
-      border-radius: 20px;
-      font-size: .8rem;
-      font-weight: 700;
-      margin-top: 8px;
-    }
-
-    .contact-box {
-      background: var(--blue);
-      color: white;
-      border-radius: 18px;
-      padding: 45px;
-      margin-top: 30px;
-    }
-
-    .contact-box h2 {
-      color: white;
-    }
-
-    .contact-box p {
-      max-width: 650px;
-      margin-bottom: 22px;
-    }
-
-    .contact-box .button {
-      background: var(--sage);
-    }
-
-    .contact-box .button:hover {
-      background: var(--sage-dark);
-    }
-
-    footer {
-      background: #1C3549;
-      color: #E5EDE7;
-      padding: 25px 0;
-      text-align: center;
-      font-size: .88rem;
-    }
-
-    @media (max-width: 760px) {
-      nav {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 15px 0;
-      }
-
-      .nav-links {
-        gap: 12px 17px;
-      }
-
-      .hero {
-        padding: 75px 0;
-      }
-
-      section {
-        padding: 65px 0;
-      }
-
-      .cards {
-        grid-template-columns: 1fr;
-      }
-
-      .metrics {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .contact-box {
-        padding: 28px;
-      }
-    }
-
-    @media (max-width: 390px) {
-      .metrics {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+<style>
+:root {
+  --navy:#203C55;
+  --navy2:#142B40;
+  --sage:#829783;
+  --sage-light:#E5EBE3;
+  --cream:#F7F4ED;
+  --white:#FFFFFF;
+  --text:#40505B;
+  --muted:#849099;
+  --line:#E6E8E1;
+}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);line-height:1.75}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;object-fit:cover}
+.container{width:min(1160px,90%);margin:auto}
+.serif{font-family:'Playfair Display',serif}
+header{position:sticky;top:0;z-index:10;background:rgba(247,244,237,.94);backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+nav{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-weight:700;color:var(--navy);font-size:1.2rem;letter-spacing:-.5px}
+.nav{display:flex;list-style:none;gap:25px;font-size:.83rem;font-weight:600}
+.nav a:hover{color:var(--sage)}
+.hero{padding:100px 0 85px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}
+.eyebrow{font-size:.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--sage);font-weight:700}
+h1{font:600 clamp(3.3rem,7vw,6.3rem)/1.05 'Playfair Display',serif;color:var(--navy);letter-spacing:-2px;margin:20px 0}
+.hero h1 span{color:var(--sage);font-style:italic}
+.hero-sub{font-size:1.13rem;color:var(--navy);font-weight:700}
+.specialty{font-size:.84rem;letter-spacing:.8px;margin:8px 0 20px;color:var(--sage)}
+.hero-copy{max-width:550px;font-size:1rem;color:var(--text)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:13px 23px;background:var(--navy);color:white;border-radius:3px;font-size:.85rem;font-weight:700;transition:.25s}
+.btn:hover{background:var(--sage);transform:translateY(-3px)}
+.btn-outline{background:transparent;border:1px solid var(--navy);color:var(--navy)}
+.hero-visual{position:relative}
+.hero-visual img{height:490px;border-radius:3px}
+.image-note{position:absolute;bottom:-20px;left:-25px;background:var(--navy);color:white;padding:20px 25px;max-width:220px;font:1.1rem 'Playfair Display',serif}
+.hero-number{position:absolute;right:-15px;top:25px;background:var(--sage);color:white;padding:14px 19px;font-size:.8rem;letter-spacing:1px}
+section{padding:95px 0;scroll-margin-top:75px}
+.white{background:white}
+.section-top{margin-bottom:38px}
+.kicker{color:var(--sage);font-size:.72rem;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+h2{font:600 clamp(2.2rem,4.5vw,3.5rem)/1.2 'Playfair Display',serif;color:var(--navy);margin:12px 0 18px}
+.lead{max-width:760px;font-size:1.02rem}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-image img{height:440px}
+.about-copy p{margin-bottom:15px}
+.signature{font:italic 1.4rem 'Playfair Display',serif;color:var(--sage);margin-top:22px}
+.expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{padding:27px;background:var(--cream);border:1px solid var(--line);transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--sage)}
+.card .num{font-size:.75rem;letter-spacing:2px;color:var(--sage);font-weight:700}
+.card h3{font:600 1.25rem 'Playfair Display',serif;color:var(--navy);margin:13px 0}
+.card p{font-size:.9rem}
+.skills-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+.skill-group{padding:20px 0;border-bottom:1px solid var(--line)}
+.skill-group h3{font-size:.94rem;color:var(--navy);margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:9px}
+.tag{background:var(--sage-light);color:#45604B;padding:7px 13px;font-size:.8rem;border-radius:2px;font-weight:600}
+.impact{background:var(--navy);color:white}
+.impact h2{color:white}
+.impact .kicker{color:#B9CBB9}
+.impact .lead{color:#D6DFE4}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:45px}
+.metric{padding:25px 18px;border-top:2px solid var(--sage);background:rgba(255,255,255,.06)}
+.metric strong{display:block;font:600 2.7rem 'Playfair Display',serif;color:#C2D2BF;margin-bottom:12px}
+.metric span{font-size:.85rem;color:#E0E6E8}
+.approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.approach{padding:28px;border-left:2px solid var(--sage);background:var(--cream)}
+.approach h3{font:600 1.3rem 'Playfair Display',serif;color:var(--navy);margin:12px 0}
+.education-list{max-width:800px}
+.education-item{padding:23px 0;border-bottom:1px solid var(--line)}
+.education-item h3{color:var(--navy);font-size:1.1rem}
+.education-item p{color:var(--muted);font-size:.9rem}
+.cert-card{max-width:650px;background:var(--cream);padding:30px;border:1px solid var(--line)}
+.status{display:inline-block;margin-top:14px;background:var(--sage-light);color:#45604B;padding:5px 12px;font-size:.76rem;font-weight:700}
+.contact{background:var(--navy2);color:white}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.contact h2{color:white;font-size:3.5rem}
+.contact .kicker{color:#B9CBB9}
+.contact p{color:#D7E0E4;max-width:500px}
+.contact-links{display:flex;flex-direction:column;gap:15px}
+.contact-link{padding:18px 20px;border:1px solid #536777;display:flex;justify-content:space-between;align-items:center;transition:.2s}
+.contact-link:hover{background:var(--sage);border-color:var(--sage)}
+.contact-link small{display:block;color:#C1D0D4;font-size:.7rem;letter-spacing:1px;text-transform:uppercase}
+footer{background:#102538;color:#C8D0D3;text-align:center;padding:25px;font-size:.8rem}
+@media(max-width:850px){
+ .hero-grid,.about-grid,.skills-layout,.contact-grid{grid-template-columns:1fr}
+ .hero-visual{margin:20px 0 20px 15px}
+ .hero-visual img{height:380px}
+ .expertise-grid,.approach-grid{grid-template-columns:repeat(2,1fr)}
+ .metrics{grid-template-columns:repeat(2,1fr)}
+ .nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}
+}
+@media(max-width:550px){
+ nav{align-items:flex-start;flex-direction:column;padding:15px 0}
+ .nav{justify-content:flex-start;font-size:.76rem}
+ .hero{padding:65px 0}
+ section{padding:65px 0}
+ .expertise-grid,.approach-grid{grid-template-columns:1fr}
+ .hero-visual img{height:300px}
+ .image-note{left:-10px}
+ .contact h2{font-size:2.8rem}
+ .metrics strong{font-size:2.2rem}
+}
+</style>
 </head>
 
 <body>
-
 <header>
-  <nav class="container">
-    <a href="#home" class="logo">Sneha Vishwakarma.</a>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#expertise">Expertise</a></li>
-      <li><a href="#impact">Impact</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#approach">Approach</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
+<nav class="container">
+<a class="logo" href="#home">SNEHA VISHWAKARMA.</a>
+<ul class="nav">
+<li><a href="#about">About</a></li>
+<li><a href="#expertise">Expertise</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#impact">Impact</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
 </header>
 
 <main>
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div>
+<p class="eyebrow">Finance · Analytics · Strategy</p>
+<h1 class="serif">Building Clarity.<br><span>Driving Performance.</span><br>Enabling Growth.</h1>
+<p class="hero-sub">Senior Financial Analyst</p>
+<p class="specialty">FP&A &nbsp;|&nbsp; Finance Business Partnering &nbsp;|&nbsp; SaaS Revenue Analytics</p>
+<p class="hero-copy">I bring together financial expertise, data analytics, and business strategy to turn complex numbers into clear insights and better business decisions.</p>
+<div class="actions">
+<a href="#expertise" class="btn">Explore My Expertise ↗</a>
+<a href="#contact" class="btn btn-outline">Let's Connect</a>
+</div>
+</div>
+<div class="hero-visual">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=85" alt="Minimal laptop workspace with technology and productivity tools">
+<div class="hero-number">01 / FINANCE & STRATEGY</div>
+<div class="image-note">Turning numbers into meaningful business decisions.</div>
+</div>
+</div>
+</section>
 
-  <section class="hero" id="home">
-    <div class="container">
-      <p class="eyebrow">Welcome to my professional portfolio</p>
-      <h1>Sneha Vishwakarma</h1>
-      <p class="tagline">Building Clarity. Driving Performance. Enabling Growth.</p>
-      <p class="designation">
-        Senior Financial Analyst
-      </p>
-      <p class="hero-copy">
-        FP&A | Finance Business Partnering | SaaS Revenue Analytics
-        <br><br>
-        I bring together financial expertise, data analytics, and business
-        strategy to turn complex numbers into clear insights and better
-        business decisions.
-      </p>
-      <a href="#expertise" class="button">Explore My Expertise</a>
-      <a href="#contact" class="button button-outline">Let's Connect</a>
-    </div>
-  </section>
+<section class="white" id="about">
+<div class="container about-grid">
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1000&q=85" alt="Minimal notebook and writing tools on a desk">
+</div>
+<div class="about-copy">
+<p class="kicker">A little about me</p>
+<h2>Connecting Finance, Data & Business Strategy.</h2>
+<p>I'm a finance professional with 6+ years of experience across Financial Planning & Analysis (FP&A), SaaS revenue analytics, and business finance partnering.</p>
+<p>My experience spans high-growth B2B organizations, where financial visibility, reliable reporting, and data-driven decisions play an important role in business performance.</p>
+<p>I enjoy working beyond traditional financial reporting. I build financial models, streamline reporting processes, automate recurring analysis, and develop dashboards that translate complex financial and operational data into actionable insights.</p>
+<p>My technical experience with SQL, Snowflake, Power BI, Tableau, Excel, and financial planning platforms allows me to bridge the gap between raw data and meaningful financial intelligence.</p>
+<p>I've contributed to measurable improvements in forecast accuracy, reporting turnaround, and process efficiency. I believe good finance should do more than explain what happened—it should help organizations understand why it happened and what they can do next.</p>
+<p>Outside the numbers, I value continuous learning, collaboration, and finding better ways to solve business problems.</p>
+<p class="signature">Build clarity. Strengthen performance. Enable growth.</p>
+</div>
+</div>
+</section>
 
-  <section class="white-section" id="about">
-    <div class="container">
-      <p class="section-label">A little about me</p>
-      <h2>Connecting Finance, Data, and Business Strategy.</h2>
+<section id="expertise">
+<div class="container">
+<div class="section-top">
+<p class="kicker">What I bring to the table</p>
+<h2>Finance That Moves Business Forward.</h2>
+<p class="lead">Combining financial discipline, analytical thinking, and business understanding to support better decisions and sustainable performance.</p>
+</div>
+<div class="expertise-grid">
+<article class="card"><span class="num">01 / PARTNERSHIP</span><h3>Finance Business Partnering</h3><p>Collaborating with business leaders, connecting financial performance with strategic priorities, evaluating business drivers, and supporting informed decisions.</p></article>
+<article class="card"><span class="num">02 / PLANNING</span><h3>Financial Planning & Analysis</h3><p>Budgeting, forecasting, variance analysis, financial modeling, scenario planning, and performance monitoring.</p></article>
+<article class="card"><span class="num">03 / SAAS</span><h3>Revenue & Performance Analytics</h3><p>Analyzing ARR and MRR movements, bookings, retention trends, and revenue drivers to support growth planning.</p></article>
+<article class="card"><span class="num">04 / INSIGHTS</span><h3>Strategic Reporting</h3><p>Management reporting, KPI dashboards, financial presentations, and executive-level insights that simplify complex information.</p></article>
+<article class="card"><span class="num">05 / EFFICIENCY</span><h3>Process Optimization</h3><p>Streamlining reporting processes, reducing manual effort, automating workflows, and building scalable solutions.</p></article>
+<article class="card"><span class="num">06 / INTELLIGENCE</span><h3>Data & Business Intelligence</h3><p>Connecting financial and operational data through analytics tools to create meaningful insights and support decisions.</p></article>
+</div>
+</div>
+</section>
 
-      <div class="intro">
-        <p>
-          I'm a finance professional with 6+ years of experience across
-          Financial Planning & Analysis (FP&A), SaaS revenue analytics,
-          and business finance partnering.
-        </p>
-        <br>
-        <p>
-          My experience spans high-growth B2B organizations, where financial
-          visibility, reliable reporting, and data-driven decisions play
-          an important role in business performance.
-        </p>
-        <br>
-        <p>
-          I enjoy working beyond traditional financial reporting. I build
-          financial models, streamline reporting processes, automate
-          recurring analysis, and develop dashboards that help translate
-          complex financial and operational data into actionable insights.
-        </p>
-        <br>
-        <p>
-          My technical experience with SQL, Snowflake, Power BI, Tableau,
-          Excel, and financial planning platforms allows me to bridge the
-          gap between raw data and meaningful financial intelligence.
-        </p>
-        <br>
-        <p>
-          I've contributed to measurable improvements in forecast accuracy,
-          reporting turnaround, and process efficiency. I believe good
-          finance should do more than explain what happened—it should help
-          organizations understand why it happened and what they can do next.
-        </p>
-        <br>
-        <p>
-          Outside the numbers, I value continuous learning, collaboration,
-          and finding better ways to solve business problems.
-        </p>
-        <br>
-        <strong>
-          My approach is simple: build clarity, strengthen performance,
-          and help businesses make decisions with confidence.
-        </strong>
-      </div>
-    </div>
-  </section>
+<section class="white" id="skills">
+<div class="container skills-layout">
+<div>
+<p class="kicker">The technical toolkit</p>
+<h2>Where Finance Meets Technology.</h2>
+<p class="lead">Using the right tools to transform raw information into reliable financial intelligence.</p>
+</div>
+<div>
+<div class="skill-group"><h3>Data & Querying</h3><div class="tags"><span class="tag">SQL</span><span class="tag">Snowflake</span></div></div>
+<div class="skill-group"><h3>Business Intelligence</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span></div></div>
+<div class="skill-group"><h3>Financial Analysis</h3><div class="tags"><span class="tag">Advanced Excel</span></div></div>
+<div class="skill-group"><h3>Planning & Modeling</h3><div class="tags"><span class="tag">Pigment</span></div></div>
+<div class="skill-group"><h3>Business Systems</h3><div class="tags"><span class="tag">NetSuite</span><span class="tag">Salesforce</span></div></div>
+</div>
+</div>
+</section>
 
-  <section id="expertise">
-    <div class="container">
-      <p class="section-label">What I bring to the table</p>
-      <h2>Turning Financial Insights Into Business Impact.</h2>
-      <p class="intro">
-        I work at the intersection of finance, data, and business strategy—
-        partnering with stakeholders to understand performance, challenge
-        assumptions, identify opportunities, and support better decisions.
-      </p>
+<section class="impact" id="impact">
+<div class="container">
+<p class="kicker">Selected achievements</p>
+<h2>Turning Effort Into Measurable Impact.</h2>
+<p class="lead">A snapshot of improvements in financial planning, reporting, and process efficiency.</p>
+<div class="metrics">
+<div class="metric"><strong>15%</strong><span>Forecast accuracy improvement</span></div>
+<div class="metric"><strong>30%</strong><span>Faster ARR reporting turnaround</span></div>
+<div class="metric"><strong>40%</strong><span>Reduction in manual reporting effort</span></div>
+<div class="metric"><strong>15–20%</strong><span>Improved month-close efficiency</span></div>
+</div>
+</div>
+</section>
 
-      <div class="cards">
-        <article class="card">
-          <p class="number">01</p>
-          <h3>Finance Business Partnering</h3>
-          <p>
-            Collaborating with cross-functional business leaders to connect
-            financial performance with strategic priorities. Translating
-            business activities into financial insights, evaluating
-            performance drivers, and supporting informed decisions.
-          </p>
-        </article>
+<section id="approach">
+<div class="container">
+<p class="kicker">My philosophy</p>
+<h2>How I Think. How I Work. How I Create Impact.</h2>
+<p class="lead">My approach combines financial discipline, analytical curiosity, and a strong understanding of business priorities.</p>
+<div class="approach-grid" style="margin-top:35px">
+<div class="approach"><span class="num">01</span><h3>Think Strategically</h3><p>Look beyond financial numbers to understand business drivers, identify opportunities, and connect financial outcomes with organizational goals.</p></div>
+<div class="approach"><span class="num">02</span><h3>Make Data Meaningful</h3><p>Transform complex financial and operational data into clear insights that support informed decisions and meaningful conversations.</p></div>
+<div class="approach"><span class="num">03</span><h3>Drive Continuous Improvement</h3><p>Challenge existing processes, embrace automation, and build scalable solutions that improve efficiency, accuracy, and visibility.</p></div>
+</div>
+</div>
+</section>
 
-        <article class="card">
-          <p class="number">02</p>
-          <h3>Financial Planning & Analysis</h3>
-          <p>
-            Budgeting, forecasting, variance analysis, financial modeling,
-            scenario planning, and performance monitoring to strengthen
-            financial visibility and business planning.
-          </p>
-        </article>
+<section class="white" id="education">
+<div class="container">
+<p class="kicker">Academic background</p>
+<h2>Education.</h2>
+<div class="education-list">
+<div class="education-item"><h3>Master of Business Administration (MBA)</h3><p>Financial Management</p></div>
+<div class="education-item"><h3>Master of Science (MSc)</h3><p>Data Analytics</p></div>
+<div class="education-item"><h3>Bachelor of Engineering (B.E.)</h3><p>Computer Science</p></div>
+</div>
+</div>
+</section>
 
-        <article class="card">
-          <p class="number">03</p>
-          <h3>SaaS Revenue & Performance Analytics</h3>
-          <p>
-            Analyzing recurring revenue performance, ARR and MRR movements,
-            bookings, retention trends, and revenue drivers to support
-            growth planning and commercial decisions.
-          </p>
-        </article>
+<section id="certifications">
+<div class="container">
+<p class="kicker">Continuous learning</p>
+<h2>Professional Development.</h2>
+<div class="cert-card">
+<h3 style="color:var(--navy)">Financial Modeling & Valuation Analyst (FMVA)</h3>
+<p>Developing advanced capabilities in financial modeling, valuation, forecasting, and financial analysis.</p>
+<span class="status">In Progress</span>
+</div>
+</div>
+</section>
 
-        <article class="card">
-          <p class="number">04</p>
-          <h3>Strategic Reporting & Executive Insights</h3>
-          <p>
-            Developing management reporting frameworks, KPI dashboards,
-            financial presentations, and executive-level insights that
-            simplify complex business information.
-          </p>
-        </article>
-
-        <article class="card">
-          <p class="number">05</p>
-          <h3>Process Optimization & Automation</h3>
-          <p>
-            Improving reporting processes, reducing manual effort,
-            streamlining financial workflows, and building scalable
-            solutions that improve accuracy and efficiency.
-          </p>
-        </article>
-
-        <article class="card">
-          <p class="number">06</p>
-          <h3>Data Analytics & Business Intelligence</h3>
-          <p>
-            Connecting financial and operational data through SQL,
-            Snowflake, Power BI, Tableau, and advanced Excel to create
-            meaningful analysis and support data-driven decisions.
-          </p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="white-section" id="skills">
-    <div class="container">
-      <p class="section-label">My technical toolkit</p>
-      <h2>Tools That Power My Work.</h2>
-
-      <div class="tool-group">
-        <h3>Data & Querying</h3>
-        <div class="tags">
-          <span class="tag">SQL</span>
-          <span class="tag">Snowflake</span>
-        </div>
-      </div>
-
-      <div class="tool-group">
-        <h3>Business Intelligence</h3>
-        <div class="tags">
-          <span class="tag">Power BI</span>
-          <span class="tag">Tableau</span>
-        </div>
-      </div>
-
-      <div class="tool-group">
-        <h3>Financial Analysis</h3>
-        <div class="tags">
-          <span class="tag">Advanced Excel</span>
-        </div>
-      </div>
-
-      <div class="tool-group">
-        <h3>Planning & Modeling</h3>
-        <div class="tags">
-          <span class="tag">Pigment</span>
-        </div>
-      </div>
-
-      <div class="tool-group">
-        <h3>Enterprise Business Systems</h3>
-        <div class="tags">
-          <span class="tag">NetSuite</span>
-          <span class="tag">Salesforce</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="impact">
-    <div class="container">
-      <p class="section-label">Selected achievements</p>
-      <h2>Turning Effort Into Measurable Impact.</h2>
-      <p class="intro">
-        A snapshot of improvements in financial planning, reporting,
-        and process efficiency.
-      </p>
-
-      <div class="metrics">
-        <div class="metric">
-          <strong>15%</strong>
-          <span>Forecast accuracy improvement</span>
-        </div>
-        <div class="metric">
-          <strong>30%</strong>
-          <span>Faster ARR reporting turnaround</span>
-        </div>
-        <div class="metric">
-          <strong>40%</strong>
-          <span>Reduction in manual reporting effort</span>
-        </div>
-        <div class="metric">
-          <strong>15–20%</strong>
-          <span>Improved month-close efficiency</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="white-section" id="approach">
-    <div class="container">
-      <p class="section-label">My philosophy</p>
-      <h2>How I Think. How I Work. How I Create Impact.</h2>
-      <p class="intro">
-        My approach combines financial discipline, analytical curiosity,
-        and a strong understanding of business priorities.
-      </p>
-
-      <div class="cards">
-        <article class="card approach-card">
-          <div class="approach-icon">01</div>
-          <div>
-            <h3>Think Strategically</h3>
-            <p>
-              Look beyond financial numbers to understand business drivers,
-              identify opportunities, and connect financial outcomes with
-              organizational goals.
-            </p>
-          </div>
-        </article>
-
-        <article class="card approach-card">
-          <div class="approach-icon">02</div>
-          <div>
-            <h3>Make Data Meaningful</h3>
-            <p>
-              Transform complex financial and operational data into clear
-              insights that support informed decisions and meaningful
-              business conversations.
-            </p>
-          </div>
-        </article>
-
-        <article class="card approach-card">
-          <div class="approach-icon">03</div>
-          <div>
-            <h3>Drive Continuous Improvement</h3>
-            <p>
-              Challenge existing processes, embrace automation, and build
-              scalable solutions that improve efficiency, accuracy,
-              and financial visibility.
-            </p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="education">
-    <div class="container">
-      <p class="section-label">Academic background</p>
-      <h2>Education.</h2>
-
-      <div class="card">
-        <div class="education-item">
-          <h3>Master of Business Administration (MBA)</h3>
-          <p>Financial Management</p>
-        </div>
-        <div class="education-item">
-          <h3>Master of Science (MSc)</h3>
-          <p>Data Analytics</p>
-        </div>
-        <div class="education-item">
-          <h3>Bachelor of Engineering (B.E.)</h3>
-          <p>Computer Science</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="white-section" id="certifications">
-    <div class="container">
-      <p class="section-label">Continuous learning</p>
-      <h2>Professional Development.</h2>
-
-      <div class="card">
-        <h3>Financial Modeling & Valuation Analyst (FMVA)</h3>
-        <p>Building advanced capabilities in financial modeling,
-          valuation, forecasting, and financial analysis.</p>
-        <span class="status">In Progress</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="container">
-      <div class="contact-box">
-        <p class="section-label" style="color:#C5D8C5">Let's connect</p>
-        <h2>Let's Connect.</h2>
-        <p>
-          I believe meaningful opportunities begin with meaningful
-          conversations. Whether you're exploring finance opportunities,
-          exchanging ideas around FP&A and business analytics, or interested
-          in collaborating on finance transformation and reporting
-          initiatives, I'd be happy to connect.
-        </p>
-
-        <a class="button"
-           href="https://www.linkedin.com/in/snehavkarma"
-           target="_blank" rel="noopener noreferrer">
-          Connect on LinkedIn
-        </a>
-
-        <a class="button"
-           href="mailto:snehatara1703@gmail.com">
-          Send me an Email
-        </a>
-      </div>
-    </div>
-  </section>
-
+<section class="contact" id="contact">
+<div class="container contact-grid">
+<div>
+<p class="kicker">The next conversation starts here</p>
+<h2 class="serif">Let's Connect.</h2>
+<p>I believe meaningful opportunities begin with meaningful conversations. Whether you're exploring finance opportunities, exchanging ideas around FP&A and business analytics, or interested in collaborating on finance transformation and reporting initiatives, I'd be happy to connect.</p>
+</div>
+<div class="contact-links">
+<a class="contact-link" href="https://www.linkedin.com/in/snehavkarma" target="_blank" rel="noopener noreferrer"><span><small>LinkedIn</small>Connect professionally</span><span>↗</span></a>
+<a class="contact-link" href="mailto:snehatara1703@gmail.com"><span><small>Email</small>snehatara1703@gmail.com</span><span>↗</span></a>
+</div>
+</div>
+</section>
 </main>
 
-<footer>
-  <div class="container">
-    © <span id="year">2026</span> Sneha Vishwakarma.
-    Built with clarity and purpose.
-  </div>
-</footer>
-
-<script>
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
-</script>
-
+<footer>© <span id="year"></span> Sneha Vishwakarma. Built with clarity and purpose.</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
