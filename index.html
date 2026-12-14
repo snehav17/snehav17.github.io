@@ -1,180 +1,288 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sneha V | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sneha V | Portfolio</title>
+<meta name="description" content="Welcome to Sneha V's personal portfolio.">
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #faf9f6;
-      color: #222;
-      line-height: 1.6;
-    }
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #fbfaff;
+  color: #29243a;
+  line-height: 1.7;
+}
 
-    nav {
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: white;
-    }
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: rgba(255,255,255,.94);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 15px #30204a0b;
+}
 
-    nav h2 {
-      color: #805eb5;
-    }
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: #8054b8;
+}
 
-    nav a {
-      color: #333;
-      text-decoration: none;
-      margin-left: 15px;
-    }
+nav a {
+  text-decoration: none;
+  color: #51465f;
+  margin-left: 22px;
+  font-size: 14px;
+  font-weight: 600;
+}
 
-    .hero {
-      min-height: 75vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 40px 20px;
-    }
+nav a:hover {
+  color: #9868ce;
+}
 
-    .hero h1 {
-      font-size: clamp(42px, 8vw, 70px);
-      margin: 15px 0;
-    }
+.hero {
+  min-height: 85vh;
+  padding: 100px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(
+    circle at top right,
+    #eee3ff,
+    #fbfaff 65%
+  );
+}
 
-    .hero h1 span {
-      color: #805eb5;
-    }
+.tag {
+  background: #eee4fc;
+  color: #8054b8;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
 
-    .hero p {
-      max-width: 550px;
-      color: #666;
-      font-size: 18px;
-    }
+.hero h1 {
+  font-size: clamp(45px, 8vw, 76px);
+  line-height: 1.15;
+  margin: 25px 0;
+  letter-spacing: -2px;
+}
 
-    .btn {
-      display: inline-block;
-      margin-top: 25px;
-      padding: 12px 26px;
-      background: #805eb5;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
-    }
+.hero h1 span {
+  color: #9163c5;
+}
 
-    section {
-      padding: 65px 10%;
-      text-align: center;
-    }
+.hero p {
+  max-width: 580px;
+  color: #756c82;
+  font-size: 18px;
+}
 
-    section h2 {
-      font-size: 32px;
-      margin-bottom: 18px;
-    }
+.btn {
+  display: inline-block;
+  background: #8054b8;
+  color: white;
+  padding: 13px 30px;
+  border-radius: 30px;
+  margin-top: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .3s;
+}
 
-    section p {
-      color: #666;
-    }
+.btn:hover {
+  background: #624091;
+  transform: translateY(-3px);
+}
 
-    .card {
-      background: white;
-      padding: 28px;
-      margin: 18px auto;
-      max-width: 600px;
-      border-radius: 14px;
-      box-shadow: 0 5px 20px #00000008;
-    }
+section {
+  padding: 85px 10%;
+  text-align: center;
+}
 
-    footer {
-      text-align: center;
-      padding: 25px;
-      background: white;
-      color: #777;
-    }
+.section-label {
+  color: #9163c5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
 
-    @media (max-width: 600px) {
-      nav {
-        flex-direction: column;
-        gap: 12px;
-      }
+section h2 {
+  font-size: 36px;
+  margin: 10px 0 30px;
+}
 
-      nav a {
-        margin: 5px;
-      }
-    }
-  </style>
+.card-container {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
+  background: white;
+  padding: 32px 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px #4b32700b;
+  border: 1px solid #eee8f7;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px #4b327018;
+}
+
+.card h3 {
+  color: #8054b8;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #786f83;
+  font-size: 15px;
+}
+
+.contact {
+  background: #f1eaff;
+}
+
+footer {
+  text-align: center;
+  padding: 28px;
+  background: #29243a;
+  color: white;
+  font-size: 14px;
+}
+
+@media(max-width: 650px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 65px 7%;
+  }
+
+  .hero {
+    min-height: 75vh;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <nav>
-    <h2>Sneha V.</h2>
-    <div>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
-
-  <div class="hero">
-    <p>WELCOME TO MY PORTFOLIO</p>
-
-    <h1>Hello, I'm <span>Sneha.</span></h1>
-
-    <p>
-      Welcome to my personal portfolio.
-      I'm excited to share my journey, interests,
-      skills and future projects with you.
-    </p>
-
-    <a href="#about" class="btn">
-      Explore My Portfolio
-    </a>
+<nav>
+  <div class="logo">Sneha V.</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
   </div>
+</nav>
 
-  <section id="about">
-    <h2>About Me</h2>
+<header class="hero" id="home">
+  <span class="tag">WELCOME TO MY PORTFOLIO</span>
+
+  <h1>Hello, I'm <span>Sneha.</span></h1>
+
+  <p>
+    Exploring, learning and creating.
+    Welcome to my personal corner of the internet,
+    where I'll share my journey, skills and ideas.
+  </p>
+
+  <a href="#about" class="btn">Discover My Journey →</a>
+</header>
+
+<section id="about">
+  <span class="section-label">GET TO KNOW ME</span>
+  <h2>About Me</h2>
+
+  <div class="card">
+    <p>
+      Hi! I'm Sneha. Welcome to my portfolio!
+      I'm passionate about learning new things,
+      developing my abilities and exploring
+      exciting opportunities.
+      More about my journey coming soon.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <span class="section-label">WHAT I BRING</span>
+  <h2>My Skills</h2>
+
+  <div class="card-container">
     <div class="card">
-      <p>
-        Hi! I'm Sneha. This is my personal space
-        on the internet. More about me coming soon!
-      </p>
+      <h3>Technical Skills</h3>
+      <p>My technical skills will be added here soon.</p>
     </div>
-  </section>
 
-  <section id="skills">
-    <h2>My Skills</h2>
     <div class="card">
-      <p>My skills and expertise will be added here soon.</p>
+      <h3>Creative Thinking</h3>
+      <p>Ideas, curiosity and a willingness to learn.</p>
     </div>
-  </section>
 
-  <section id="projects">
-    <h2>My Projects</h2>
     <div class="card">
-      <p>Exciting projects coming soon!</p>
+      <h3>Continuous Learning</h3>
+      <p>Always exploring new knowledge and opportunities.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <p>My contact information will be added soon.</p>
-  </section>
+<section id="projects">
+  <span class="section-label">MY WORK</span>
+  <h2>Featured Projects</h2>
 
-  <footer>
-    © 2026 Sneha V. All rights reserved.
-  </footer>
+  <div class="card">
+    <h3>Coming Soon ✨</h3>
+    <p>
+      I'm preparing some exciting work.
+      My projects will be showcased here soon!
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <span class="section-label">LET'S CONNECT</span>
+  <h2>Get In Touch</h2>
+  <p>
+    More contact details coming soon.
+    Thank you for visiting my portfolio!
+  </p>
+</section>
+
+<footer>
+  © 2026 Sneha V. Made with care.
+</footer>
 
 </body>
 </html>
