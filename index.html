@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1F3045">
-<meta name="description" content="Sneha Vishwakarma — Strategic Finance and Revenue Analytics Professional.">
+<meta name="description" content="Sneha Vishwakarma | Strategic Finance, FP&A, Revenue Analytics and Business Impact">
 <title>Sneha Vishwakarma | Strategic Finance & Revenue Analytics</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,675 +14,205 @@
 
 <style>
 :root {
-  --navy: #1F3045;
-  --copper: #B47B58;
-  --sand: #EDE4D9;
-  --white: #FAF9F6;
-  --mist: #D8DDE2;
-  --slate: #596575;
-  --ink: #263447;
-  --line: rgba(31,48,69,.13);
-  --shadow: 0 18px 55px rgba(31,48,69,.09);
+  --navy:#1F3045;
+  --copper:#B47B58;
+  --sand:#EDE4D9;
+  --white:#FAF9F6;
+  --mist:#D8DDE2;
+  --slate:#596575;
+  --ink:#263447;
+  --line:rgba(31,48,69,.13);
+  --shadow:0 18px 55px rgba(31,48,69,.10);
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-
-body {
-  font-family: 'Inter', sans-serif;
-  background: var(--white);
-  color: var(--ink);
-  line-height: 1.7;
-  overflow-x: hidden;
-}
-
-a { text-decoration: none; color: inherit; }
-
-button, a { -webkit-tap-highlight-color: transparent; }
-
-.container { width: min(1160px, 88%); margin: auto; }
-
-h1, h2, h3 {
-  font-family: 'DM Serif Display', serif;
-  font-weight: 400;
-  line-height: 1.15;
-}
-
-h2 { font-size: clamp(2.1rem, 4vw, 3.2rem); color: var(--navy); }
-
-.section { padding: 105px 0; }
-
-.section-heading { max-width: 680px; margin: 0 auto 52px; text-align: center; }
-
-.section-heading p { color: var(--slate); margin-top: 13px; }
-
-.eyebrow {
-  display: inline-block;
-  color: var(--copper);
-  font-size: .76rem;
-  font-weight: 800;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  margin-bottom: 15px;
-}
-
-.accent { color: var(--copper); }
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  padding: 13px 23px;
-  border-radius: 5px;
-  font-size: .88rem;
-  font-weight: 700;
-  transition: .3s ease;
-  border: 1px solid transparent;
-}
-
-.btn-primary { background: var(--copper); color: white; }
-.btn-primary:hover { background: #986443; transform: translateY(-3px); }
-
-.btn-outline { border-color: rgba(255,255,255,.5); color: white; }
-.btn-outline:hover { background: white; color: var(--navy); }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Inter,sans-serif;background:var(--white);color:var(--ink);line-height:1.7;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,89%);margin:auto}
+h1,h2,h3{font-family:"DM Serif Display",serif;font-weight:400;line-height:1.15}
+h2{font-size:clamp(2.2rem,4vw,3.4rem);color:var(--navy)}
+p{line-height:1.8}
+.accent{color:var(--copper)}
+.section{padding:105px 0}
+.section-heading{text-align:center;max-width:720px;margin:0 auto 55px}
+.section-heading p{color:var(--slate);margin-top:14px}
+.eyebrow{color:var(--copper);font-size:.74rem;font-weight:800;letter-spacing:2.6px;text-transform:uppercase;display:inline-block;margin-bottom:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;border-radius:5px;font-weight:800;font-size:.84rem;transition:.3s}
+.btn-primary{background:var(--copper);color:white}
+.btn-primary:hover{background:#956341;transform:translateY(-3px)}
+.btn-outline{border:1px solid rgba(255,255,255,.5);color:white}
+.btn-outline:hover{background:white;color:var(--navy)}
 
 /* Navigation */
-
-header {
-  position: fixed;
-  top: 0; left: 0; right: 0;
-  z-index: 1000;
-  background: rgba(250,249,246,.93);
-  backdrop-filter: blur(15px);
-  border-bottom: 1px solid var(--line);
-  transition: .3s;
-}
-
-.nav {
-  min-height: 76px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 25px;
-}
-
-.logo {
-  font-family: 'DM Serif Display', serif;
-  font-size: 1.4rem;
-  color: var(--navy);
-  white-space: nowrap;
-}
-
-.logo span { color: var(--copper); }
-
-.nav-links { display: flex; align-items: center; gap: 23px; }
-
-.nav-links a {
-  font-size: .78rem;
-  font-weight: 700;
-  color: var(--slate);
-  transition: .25s;
-}
-
-.nav-links a:hover { color: var(--copper); }
-
-.menu-toggle {
-  display: none;
-  border: 0;
-  background: transparent;
-  color: var(--navy);
-  font-size: 1.7rem;
-  cursor: pointer;
-}
+header{position:fixed;z-index:1000;top:0;left:0;right:0;background:rgba(250,249,246,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-family:"DM Serif Display",serif;font-size:1.45rem;color:var(--navy)}
+.logo span{color:var(--copper)}
+.nav-links{display:flex;gap:20px;align-items:center}
+.nav-links a{font-size:.76rem;font-weight:700;color:var(--slate);transition:.2s}
+.nav-links a:hover{color:var(--copper)}
+.menu-toggle{display:none;background:none;border:0;font-size:1.8rem;color:var(--navy);cursor:pointer}
 
 /* Hero */
+.hero{min-height:760px;padding:155px 0 100px;background:radial-gradient(circle at 85% 30%,rgba(180,123,88,.22),transparent 28%),radial-gradient(circle at 10% 90%,rgba(216,221,226,.14),transparent 30%),var(--navy);color:white;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;width:580px;height:580px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-200px;top:40px;animation:spin 40s linear infinite}
+.hero:after{content:"";position:absolute;width:400px;height:400px;border:1px dashed rgba(214,161,125,.28);border-radius:50%;right:-110px;top:130px;animation:spin 30s linear infinite reverse}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;position:relative;z-index:2}
+.hero .eyebrow{color:#D6A17D}
+.hero h1{font-size:clamp(3.4rem,6.5vw,6rem);letter-spacing:-1.5px;max-width:760px}
+.hero h1 span{color:#D6A17D}
+.hero-subtitle{font-weight:700;color:var(--mist);margin:25px 0 12px;font-size:1rem}
+.hero-description{max-width:590px;color:#D0D7DE;margin-bottom:30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:13px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:30px}
+.hero-tags span{border:1px solid rgba(255,255,255,.24);padding:7px 12px;border-radius:30px;font-size:.7rem;font-weight:700}
+.hero-visual{height:400px;position:relative;display:grid;place-items:center}
+.orbit{width:300px;height:300px;border:1px solid rgba(214,161,125,.45);border-radius:50%;position:absolute;animation:spin 30s linear infinite}
+.orbit:before{content:"";position:absolute;top:35px;left:35px;width:13px;height:13px;border-radius:50%;background:#D6A17D;box-shadow:0 0 25px #D6A17D}
+.orbit-inner{width:220px;height:220px;border:1px dashed rgba(255,255,255,.3);border-radius:50%;position:absolute;animation:spin 25s linear infinite reverse}
+.core{width:165px;height:165px;border-radius:50%;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#D6A17D,#956341);box-shadow:0 0 70px rgba(180,123,88,.35);animation:float 5s ease-in-out infinite;z-index:2}
+.core strong{display:block;font:3.1rem "DM Serif Display",serif;line-height:1}
+.core small{font-size:.66rem;letter-spacing:1.5px}
+.float-card{position:absolute;background:var(--white);color:var(--navy);padding:13px 16px;border-radius:8px;box-shadow:var(--shadow);font-size:.74rem;font-weight:800;z-index:3;animation:float 4s ease-in-out infinite}
+.float-one{top:25px;right:0}
+.float-two{bottom:50px;left:0;animation-delay:1s}
+.float-three{bottom:5px;right:0;animation-delay:2s}
 
-.hero {
-  min-height: 760px;
-  padding: 155px 0 100px;
-  background:
-    radial-gradient(circle at 82% 32%, rgba(180,123,88,.19), transparent 28%),
-    radial-gradient(circle at 15% 90%, rgba(216,221,226,.45), transparent 30%),
-    var(--navy);
-  color: white;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-}
+/* Moving banner */
+.ticker{background:var(--copper);color:white;overflow:hidden;padding:16px 0}
+.ticker-track{display:flex;width:max-content;animation:marquee 35s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-group{display:flex;gap:32px;padding-right:32px;white-space:nowrap;font-size:.79rem;font-weight:800;letter-spacing:1.7px}
+.ticker-group span:after{content:"✦";margin-left:32px;color:var(--sand)}
 
-.hero::before, .hero::after {
-  content: "";
-  position: absolute;
-  border: 1px solid rgba(237,228,217,.12);
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.hero::before {
-  width: 540px; height: 540px;
-  right: -160px; top: 40px;
-  animation: rotate 32s linear infinite;
-}
-
-.hero::after {
-  width: 390px; height: 390px;
-  right: -85px; top: 115px;
-  border-style: dashed;
-  animation: rotate 45s linear infinite reverse;
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.25fr .75fr;
-  gap: 55px;
-  align-items: center;
-  position: relative;
-  z-index: 2;
-}
-
-.hero .eyebrow { color: #D6A17D; }
-
-.hero h1 {
-  font-size: clamp(3.2rem, 6.5vw, 5.8rem);
-  max-width: 750px;
-  letter-spacing: -1.5px;
-}
-
-.hero h1 span { color: #D6A17D; }
-
-.hero-subtitle {
-  font-size: 1.05rem;
-  color: var(--mist);
-  margin: 24px 0 13px;
-  font-weight: 600;
-}
-
-.hero-description {
-  color: #CBD2D9;
-  max-width: 590px;
-  font-size: .98rem;
-  margin-bottom: 32px;
-}
-
-.hero-actions { display: flex; flex-wrap: wrap; gap: 13px; }
-
-.hero-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 35px; }
-
-.hero-tags span {
-  border: 1px solid rgba(255,255,255,.22);
-  color: #E9E4DF;
-  border-radius: 30px;
-  padding: 7px 13px;
-  font-size: .73rem;
-  font-weight: 600;
-}
-
-/* Hero visual */
-
-.brand-visual {
-  min-height: 380px;
-  position: relative;
-  display: grid;
-  place-items: center;
-}
-
-.orbit {
-  width: 290px; height: 290px;
-  border: 1px solid rgba(214,161,125,.45);
-  border-radius: 50%;
-  position: absolute;
-  animation: rotate 30s linear infinite;
-}
-
-.orbit::before {
-  content: "";
-  width: 13px; height: 13px;
-  border-radius: 50%;
-  background: #D6A17D;
-  position: absolute;
-  top: 40px; left: 27px;
-  box-shadow: 0 0 25px #D6A17D;
-}
-
-.orbit-two {
-  width: 215px; height: 215px;
-  border: 1px dashed rgba(255,255,255,.27);
-  border-radius: 50%;
-  position: absolute;
-  animation: rotate 22s linear infinite reverse;
-}
-
-.visual-core {
-  width: 170px; height: 170px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  background: linear-gradient(145deg, #D6A17D, #986443);
-  color: white;
-  box-shadow: 0 0 65px rgba(180,123,88,.35);
-  animation: float 5s ease-in-out infinite;
-  z-index: 2;
-}
-
-.visual-core strong {
-  display: block;
-  font-family: 'DM Serif Display', serif;
-  font-size: 2.5rem;
-  line-height: 1;
-}
-
-.visual-core small { font-size: .7rem; letter-spacing: 1.5px; }
-
-.float-card {
-  position: absolute;
-  background: rgba(250,249,246,.96);
-  color: var(--navy);
-  padding: 14px 17px;
-  border-radius: 9px;
-  box-shadow: 0 15px 35px rgba(0,0,0,.16);
-  font-size: .77rem;
-  font-weight: 800;
-  animation: float 4s ease-in-out infinite;
-  z-index: 3;
-}
-
-.float-card.one { top: 28px; right: 0; }
-.float-card.two { bottom: 36px; left: 0; animation-delay: 1s; }
-.float-card.three { bottom: 5px; right: 5px; animation-delay: 2s; }
-
-/* Ticker */
-
-.ticker {
-  overflow: hidden;
-  background: var(--copper);
-  color: white;
-  padding: 17px 0;
-}
-
-.ticker-track {
-  display: flex;
-  width: max-content;
-  animation: marquee 34s linear infinite;
-}
-
-.ticker:hover .ticker-track { animation-play-state: paused; }
-
-.ticker-content {
-  display: flex;
-  align-items: center;
-  gap: 35px;
-  padding-right: 35px;
-  white-space: nowrap;
-  font-size: .82rem;
-  font-weight: 800;
-  letter-spacing: 1.8px;
-}
-
-.ticker-content span::after {
-  content: "✦";
-  margin-left: 35px;
-  color: var(--sand);
-}
-
-/* About */
-
-.about-grid {
-  display: grid;
-  grid-template-columns: .8fr 1.2fr;
-  gap: 65px;
-  align-items: center;
-}
-
-.about-panel {
-  background: var(--navy);
-  color: white;
-  padding: 42px;
-  border-radius: 12px;
-  position: relative;
-  overflow: hidden;
-}
-
-.about-panel::after {
-  content: "";
-  position: absolute;
-  width: 190px; height: 190px;
-  border: 1px solid rgba(255,255,255,.15);
-  border-radius: 50%;
-  right: -70px; bottom: -70px;
-}
-
-.about-panel h3 { font-size: 2rem; margin-bottom: 15px; }
-.about-panel p { color: #D8DDE2; font-size: .92rem; }
-
-.about-copy p { color: var(--slate); margin: 18px 0; }
-
-.about-principles {
-  display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px;
-}
-
-.about-principles span {
-  padding: 8px 13px;
-  background: var(--sand);
-  color: var(--navy);
-  font-size: .73rem;
-  font-weight: 800;
-  border-radius: 4px;
-}
+/* Intro */
+.intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:center}
+.intro-card{background:var(--navy);color:white;padding:42px;border-radius:12px;position:relative;overflow:hidden}
+.intro-card:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(255,255,255,.15);border-radius:50%;right:-70px;bottom:-70px}
+.intro-card h3{font-size:2.1rem;margin-bottom:16px}
+.intro-card p{color:#D8DDE2;font-size:.92rem}
+.intro-copy p{color:var(--slate);margin:17px 0}
+.pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.pill{background:var(--sand);color:var(--navy);padding:8px 12px;border-radius:4px;font-size:.72rem;font-weight:800}
 
 /* Expertise */
-
-.expertise { background: #F1EEE9; }
-
-.expertise-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-.expertise-card {
-  background: var(--white);
-  padding: 31px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  transition: .35s;
-  position: relative;
-  overflow: hidden;
-}
-
-.expertise-card::after {
-  content: "";
-  position: absolute;
-  width: 5px;
-  top: 0; bottom: 0; left: 0;
-  background: var(--copper);
-  transform: scaleY(0);
-  transform-origin: bottom;
-  transition: .35s;
-}
-
-.expertise-card:hover {
-  transform: translateY(-7px);
-  box-shadow: var(--shadow);
-}
-
-.expertise-card:hover::after { transform: scaleY(1); }
-
-.card-icon {
-  width: 49px; height: 49px;
-  border-radius: 10px;
-  display: grid;
-  place-items: center;
-  background: var(--sand);
-  color: var(--copper);
-  font-size: 1.35rem;
-  margin-bottom: 20px;
-}
-
-.expertise-card h3 { font-size: 1.55rem; margin-bottom: 13px; }
-
-.expertise-card p { color: var(--slate); font-size: .88rem; line-height: 1.9; }
+.expertise{background:#F1EEE9}
+.expertise-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.expertise-card{background:white;padding:32px;border:1px solid var(--line);border-radius:10px;position:relative;overflow:hidden;transition:.35s}
+.expertise-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--copper);transform:scaleY(0);transform-origin:bottom;transition:.35s}
+.expertise-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.expertise-card:hover:before{transform:scaleY(1)}
+.card-icon{width:49px;height:49px;border-radius:10px;background:var(--sand);display:grid;place-items:center;color:var(--copper);font-size:1.45rem;margin-bottom:19px}
+.expertise-card h3{font-size:1.55rem;margin-bottom:14px}
+.expertise-card p{color:var(--slate);font-size:.85rem;line-height:2}
 
 /* Tools */
-
-.tools-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-}
-
-.tool-group {
-  padding: 23px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: white;
-  transition: .3s;
-}
-
-.tool-group:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
-
-.tool-group h3 {
-  font-family: 'Inter', sans-serif;
-  font-size: .9rem;
-  font-weight: 800;
-  color: var(--navy);
-  margin-bottom: 17px;
-}
-
-.tool-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-
-.tool-tags span {
-  display: inline-block;
-  padding: 7px 9px;
-  background: #F0ECE7;
-  border-radius: 5px;
-  color: var(--slate);
-  font-size: .72rem;
-  font-weight: 700;
-  transition: .25s;
-}
-
-.tool-tags span:hover { background: var(--navy); color: white; }
+.tools-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.tool-group{border:1px solid var(--line);border-radius:10px;background:white;padding:25px;transition:.3s}
+.tool-group:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.tool-group h3{font-family:Inter,sans-serif;font-size:.9rem;font-weight:800;color:var(--navy);margin-bottom:17px}
+.tool-tags{display:flex;flex-wrap:wrap;gap:8px}
+.tool-tags span{padding:8px 10px;border-radius:5px;background:#F0ECE7;color:var(--slate);font-size:.73rem;font-weight:700;transition:.25s}
+.tool-tags span:hover{background:var(--navy);color:white}
 
 /* Achievements */
-
-.achievements {
-  background: var(--navy);
-  color: white;
-  position: relative;
-  overflow: hidden;
-}
-
-.achievements .section-heading h2 { color: white; }
-.achievements .section-heading p { color: #D8DDE2; }
-.achievements .eyebrow { color: #D6A17D; }
-
-.stats-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.stat-card {
-  text-align: center;
-  padding: 38px 20px;
-  border: 1px solid rgba(255,255,255,.17);
-  border-radius: 10px;
-  background: rgba(255,255,255,.045);
-  transition: .3s;
-}
-
-.stat-card:hover {
-  background: rgba(255,255,255,.09);
-  transform: translateY(-6px);
-}
-
-.stat-number {
-  color: #D6A17D;
-  font-family: 'DM Serif Display', serif;
-  font-size: clamp(2.7rem, 5vw, 4.2rem);
-  line-height: 1.2;
-}
-
-.stat-card p { color: #E2E5E9; font-size: .84rem; margin-top: 10px; }
-
-.achievement-note {
-  text-align: center;
-  color: #C9D0D8;
-  font-size: .82rem;
-  margin-top: 25px;
-}
+.achievements{background:var(--navy);color:white;position:relative;overflow:hidden}
+.achievements .section-heading h2{color:white}
+.achievements .section-heading p{color:#D8DDE2}
+.achievements .eyebrow{color:#D6A17D}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.stat-card{padding:34px 20px;text-align:center;border:1px solid rgba(255,255,255,.17);border-radius:10px;background:rgba(255,255,255,.045);transition:.3s}
+.stat-card:hover{background:rgba(255,255,255,.1);transform:translateY(-7px)}
+.stat-number{font:clamp(2.8rem,5vw,4.4rem) "DM Serif Display",serif;color:#D6A17D;line-height:1.2}
+.stat-card h3{font:700 .88rem Inter,sans-serif;color:white;margin-top:9px}
+.stat-card p{font-size:.77rem;color:#C9D1DA;margin-top:7px}
+.achievement-list{display:grid;grid-template-columns:repeat(2,1fr);gap:17px;margin-top:28px}
+.achievement-item{padding:25px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:9px;transition:.3s}
+.achievement-item:hover{transform:translateY(-4px);border-color:var(--copper)}
+.achievement-item .mark{color:#D6A17D;font-size:1.3rem}
+.achievement-item h3{font-size:1.35rem;margin:8px 0}
+.achievement-item p{font-size:.83rem;color:#D0D7DE}
+.achievement-footnote{text-align:center;color:#C9D1DA;font-size:.75rem;margin-top:24px}
 
 /* Leadership */
+.leadership{background:var(--sand)}
+.leadership-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.leadership-card{background:var(--white);padding:35px;border-radius:10px;transition:.3s}
+.leadership-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.leadership-card .number{font:4.1rem "DM Serif Display",serif;color:var(--copper);line-height:1}
+.leadership-card h3{font-size:1.6rem;margin:15px 0 10px}
+.leadership-card p{font-size:.87rem;color:var(--slate)}
+.leadership-details{margin-top:27px;display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
+.leadership-detail{padding:21px;background:white;border-left:3px solid var(--copper);border-radius:5px}
+.leadership-detail strong{display:block;color:var(--navy);font-size:.87rem;margin-bottom:6px}
+.leadership-detail span{color:var(--slate);font-size:.78rem}
 
-.leadership-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 22px;
-}
+/* Working approach */
+.approach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.approach-item{padding:25px 19px;background:white;border-radius:9px;border-bottom:3px solid var(--copper);transition:.3s}
+.approach-item:hover{transform:translateY(-6px)}
+.approach-item b{color:var(--copper);font-size:.76rem;letter-spacing:1px}
+.approach-item h3{font-size:1.3rem;margin:12px 0 8px}
+.approach-item p{font-size:.78rem;color:var(--slate)}
 
-.leadership-card {
-  border-radius: 11px;
-  background: var(--sand);
-  padding: 35px;
-  position: relative;
-  overflow: hidden;
-}
-
-.leadership-card:nth-child(2) { background: #E8EBED; }
-
-.leadership-card .big-number {
-  font-family: 'DM Serif Display', serif;
-  font-size: 4rem;
-  color: var(--copper);
-  line-height: 1;
-}
-
-.leadership-card h3 { font-size: 1.6rem; margin: 16px 0 10px; }
-.leadership-card p { color: var(--slate); font-size: .9rem; }
-
-/* Approach */
-
-.approach { background: #F1EEE9; }
-
-.approach-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-}
-
-.approach-item {
-  padding: 25px 19px;
-  background: white;
-  border-radius: 9px;
-  border-bottom: 3px solid var(--copper);
-  transition: .3s;
-}
-
-.approach-item:hover { transform: translateY(-6px); }
-
-.approach-item b {
-  color: var(--copper);
-  font-size: .75rem;
-  letter-spacing: 1px;
-}
-
-.approach-item h3 { font-size: 1.25rem; margin: 12px 0 8px; }
-.approach-item p { color: var(--slate); font-size: .8rem; }
+/* Brand statement */
+.brand-statement{background:var(--sand);text-align:center;padding:90px 0}
+.brand-statement h2{max-width:850px;margin:auto;font-size:clamp(2.2rem,4.5vw,3.7rem)}
+.brand-statement p{max-width:680px;margin:20px auto 0;color:var(--slate)}
 
 /* Contact */
+.contact{background:var(--navy);color:white;text-align:center;padding:95px 0}
+.contact h2{color:white}
+.contact p{max-width:650px;margin:18px auto 28px;color:#D8DDE2}
+.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:13px}
+footer{background:#182638;color:#BEC7D0;text-align:center;padding:23px;font-size:.75rem}
 
-.contact {
-  background: var(--navy);
-  color: white;
-  text-align: center;
-  padding: 90px 0;
+/* Reveal and animations */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
 }
 
-.contact h2 { color: white; }
-.contact p { color: #D8DDE2; max-width: 620px; margin: 17px auto 27px; }
-
-.contact-links {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 13px;
+@media(max-width:950px){
+  .nav-links{gap:11px}
+  .nav-links a{font-size:.68rem}
+  .approach-grid{grid-template-columns:repeat(2,1fr)}
 }
 
-/* Footer */
-
-footer {
-  padding: 23px 0;
-  text-align: center;
-  background: #182638;
-  color: #BEC7D0;
-  font-size: .76rem;
+@media(max-width:760px){
+  .section{padding:76px 0}
+  .menu-toggle{display:block}
+  .nav{min-height:68px}
+  .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--white);padding:22px 6%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .nav-links a{font-size:.86rem}
+  .hero{min-height:auto;padding:130px 0 65px}
+  .hero-grid{grid-template-columns:1fr;gap:20px}
+  .hero h1{font-size:clamp(3rem,12vw,4.5rem)}
+  .hero-visual{height:310px}
+  .orbit{width:245px;height:245px}
+  .orbit-inner{width:185px;height:185px}
+  .core{width:135px;height:135px}
+  .intro-grid{grid-template-columns:1fr;gap:30px}
+  .expertise-grid,.tools-grid,.leadership-grid,.achievement-list{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr}
+  .leadership-details{grid-template-columns:1fr}
 }
 
-/* Reveal animations */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(28px);
-  transition: opacity .75s ease, transform .75s ease;
-}
-
-.reveal.visible { opacity: 1; transform: translateY(0); }
-
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-13px); }
-}
-
-@keyframes rotate { to { transform: rotate(360deg); } }
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    scroll-behavior: auto !important;
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: .01ms !important;
-  }
-  .reveal { opacity: 1; transform: none; }
-}
-
-/* Responsive */
-
-@media (max-width: 950px) {
-  .nav-links { gap: 13px; }
-  .nav-links a { font-size: .7rem; }
-  .tools-grid { grid-template-columns: repeat(2, 1fr); }
-  .approach-grid { grid-template-columns: repeat(2, 1fr); }
-}
-
-@media (max-width: 760px) {
-  .section { padding: 75px 0; }
-  .menu-toggle { display: block; }
-  .nav { min-height: 68px; }
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 68px; left: 0; right: 0;
-    padding: 22px 6%;
-    background: var(--white);
-    border-bottom: 1px solid var(--line);
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 17px;
-  }
-  .nav-links.open { display: flex; }
-  .nav-links a { font-size: .86rem; }
-  .hero { min-height: auto; padding: 130px 0 75px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 25px; }
-  .hero h1 { font-size: clamp(3rem, 13vw, 4.5rem); }
-  .brand-visual { min-height: 300px; }
-  .orbit { width: 235px; height: 235px; }
-  .orbit-two { width: 180px; height: 180px; }
-  .visual-core { width: 135px; height: 135px; }
-  .float-card.one { right: 4%; }
-  .float-card.two { left: 3%; }
-  .about-grid { grid-template-columns: 1fr; gap: 30px; }
-  .expertise-grid { grid-template-columns: 1fr; }
-  .stats-grid { grid-template-columns: 1fr; }
-  .leadership-grid { grid-template-columns: 1fr; }
-}
-
-@media (max-width: 480px) {
-  .container { width: 90%; }
-  .tools-grid { grid-template-columns: 1fr; }
-  .approach-grid { grid-template-columns: 1fr 1fr; }
-  .about-panel { padding: 29px; }
-  .expertise-card { padding: 25px; }
-  .hero-actions .btn { width: 100%; }
-  .float-card { font-size: .68rem; padding: 10px; }
+@media(max-width:480px){
+  .container{width:90%}
+  .approach-grid{grid-template-columns:1fr 1fr}
+  .hero-actions .btn{width:100%}
+  .intro-card{padding:29px}
+  .expertise-card{padding:25px}
+  .float-card{font-size:.65rem;padding:9px}
 }
 </style>
 </head>
@@ -690,16 +221,15 @@ footer {
 
 <header>
   <div class="container nav">
-    <a href="#home" class="logo">SNEHA<span>.</span></a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-
+    <a class="logo" href="#home">SNEHA<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
     <nav class="nav-links" id="navLinks">
       <a href="#about">About</a>
       <a href="#expertise">Expertise</a>
       <a href="#tools">Tools</a>
       <a href="#achievements">Achievements</a>
       <a href="#leadership">Leadership</a>
+      <a href="#approach">My Approach</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -707,148 +237,110 @@ footer {
 
 <main>
 
-<!-- HERO -->
-
+<!-- PERSONAL BRAND HERO -->
 <section class="hero" id="home">
   <div class="container hero-grid">
-
-    <div class="hero-content">
+    <div class="reveal">
       <span class="eyebrow">STRATEGIC FINANCE · REVENUE ANALYTICS</span>
-
-      <h1>Building <span>Clarity.</span><br>Driving Performance.</h1>
-
-      <p class="hero-subtitle">
-        Sneha Vishwakarma | Strategic Finance & Revenue Analytics
-      </p>
-
+      <h1>Building <span>Clarity.</span><br>Driving Performance.<br>Enabling Growth.</h1>
+      <p class="hero-subtitle">Sneha Vishwakarma | Strategic Finance & Revenue Analytics</p>
       <p class="hero-description">
-        Turning financial data into meaningful business insights,
-        connecting revenue performance with strategic decisions,
-        and enabling sustainable business growth.
+        I connect financial intelligence, revenue analytics and business strategy
+        to turn complex information into meaningful insights, stronger decisions
+        and measurable business value.
       </p>
-
       <div class="hero-actions">
         <a href="#expertise" class="btn btn-primary">Explore My Expertise ↗</a>
         <a href="#contact" class="btn btn-outline">Let's Connect</a>
       </div>
-
       <div class="hero-tags">
         <span>FP&A</span>
         <span>Revenue Analytics</span>
-        <span>Financial Modeling</span>
         <span>Business Partnering</span>
+        <span>Financial Modeling</span>
       </div>
     </div>
 
-    <div class="brand-visual">
+    <div class="hero-visual">
       <div class="orbit"></div>
-      <div class="orbit-two"></div>
-
-      <div class="visual-core">
-        <div>
-          <strong>SV</strong>
-          <small>FINANCE · ANALYTICS</small>
-        </div>
-      </div>
-
-      <div class="float-card one">↗ Revenue Insights</div>
-      <div class="float-card two">◆ Strategic Thinking</div>
-      <div class="float-card three">◎ Business Impact</div>
+      <div class="orbit-inner"></div>
+      <div class="core"><div><strong>SV</strong><small>FINANCE · STRATEGY</small></div></div>
+      <div class="float-card float-one">↗ Revenue Intelligence</div>
+      <div class="float-card float-two">◆ Strategic Thinking</div>
+      <div class="float-card float-three">◎ Business Impact</div>
     </div>
-
   </div>
 </section>
 
-<!-- RUNNING BANNER -->
-
-<div class="ticker" aria-label="Areas of professional expertise">
+<!-- RUNNING BRAND BANNER -->
+<div class="ticker" aria-label="Professional focus areas">
   <div class="ticker-track">
-    <div class="ticker-content">
-      <span>FINANCIAL PLANNING</span>
-      <span>REVENUE ANALYTICS</span>
-      <span>BUSINESS PARTNERING</span>
+    <div class="ticker-group">
+      <span>STRATEGIC FINANCE</span><span>REVENUE ANALYTICS</span>
+      <span>FINANCIAL PLANNING</span><span>BUSINESS PARTNERING</span>
+      <span>DATA INTELLIGENCE</span><span>PERFORMANCE MANAGEMENT</span>
       <span>FINANCIAL MODELING</span>
-      <span>DATA ANALYTICS</span>
-      <span>PERFORMANCE MANAGEMENT</span>
-      <span>STRATEGIC INSIGHTS</span>
     </div>
-    <div class="ticker-content" aria-hidden="true">
-      <span>FINANCIAL PLANNING</span>
-      <span>REVENUE ANALYTICS</span>
-      <span>BUSINESS PARTNERING</span>
+    <div class="ticker-group" aria-hidden="true">
+      <span>STRATEGIC FINANCE</span><span>REVENUE ANALYTICS</span>
+      <span>FINANCIAL PLANNING</span><span>BUSINESS PARTNERING</span>
+      <span>DATA INTELLIGENCE</span><span>PERFORMANCE MANAGEMENT</span>
       <span>FINANCIAL MODELING</span>
-      <span>DATA ANALYTICS</span>
-      <span>PERFORMANCE MANAGEMENT</span>
-      <span>STRATEGIC INSIGHTS</span>
     </div>
   </div>
 </div>
 
 <!-- ABOUT -->
-
 <section class="section" id="about">
-  <div class="container about-grid">
-
-    <div class="about-panel reveal">
+  <div class="container intro-grid">
+    <div class="intro-card reveal">
       <span class="eyebrow">MY PROFESSIONAL IDENTITY</span>
-      <h3>More than numbers. A mindset.</h3>
+      <h3>More than numbers.<br>A business mindset.</h3>
       <p>
-        Analytical thinking, financial discipline and business
-        understanding — brought together to create clarity and
-        support better decisions.
+        Analytical thinking. Financial discipline. Commercial awareness.
+        A focus on turning information into action.
       </p>
     </div>
-
-    <div class="about-copy reveal">
+    <div class="intro-copy reveal">
       <span class="eyebrow">ABOUT ME</span>
-      <h2>Finance with a <span class="accent">business perspective.</span></h2>
-
+      <h2>Finance with a <span class="accent">strategic perspective.</span></h2>
       <p>
-        I am a finance professional with 6+ years of experience
-        across FP&A, revenue analytics, financial reporting and
-        business partnering.
+        I am a finance professional with 6+ years of experience across
+        FP&A, revenue analytics, financial reporting and business partnering.
       </p>
-
       <p>
-        My work brings together financial planning, subscription
-        revenue analysis, technical analytics and performance
-        management. I enjoy translating complex data into clear,
-        actionable insights that help stakeholders understand
-        business performance.
+        My expertise spans subscription revenue performance, financial
+        planning, forecasting, technical analytics and executive reporting.
+        I bring together data, financial context and business understanding
+        to help stakeholders see what is happening, why it matters and
+        where to focus next.
       </p>
-
       <p>
-        Beyond analysis, I value collaboration, process improvement,
-        knowledge sharing and helping teams grow.
+        I also believe strong teams create stronger outcomes. I enjoy
+        collaborating across functions, improving processes and supporting
+        the development of people around me.
       </p>
-
-      <div class="about-principles">
-        <span>Analytical</span>
-        <span>Strategic</span>
-        <span>Collaborative</span>
-        <span>Impact-driven</span>
+      <div class="pill-row">
+        <span class="pill">Analytical</span>
+        <span class="pill">Strategic</span>
+        <span class="pill">Commercially Minded</span>
+        <span class="pill">Collaborative</span>
+        <span class="pill">Impact-Driven</span>
       </div>
     </div>
-
   </div>
 </section>
 
-<!-- EXPERTISE -->
-
+<!-- CORE EXPERTISE -->
 <section class="section expertise" id="expertise">
   <div class="container">
-
     <div class="section-heading reveal">
       <span class="eyebrow">WHAT I BRING TO THE TABLE</span>
       <h2>Core <span class="accent">Expertise</span></h2>
-      <p>
-        A combination of financial knowledge, analytical capability
-        and business understanding.
-      </p>
+      <p>Four connected capabilities that shape how I contribute to business performance.</p>
     </div>
 
     <div class="expertise-grid">
-
       <article class="expertise-card reveal">
         <div class="card-icon">↗</div>
         <h3>Revenue Analytics</h3>
@@ -864,9 +356,9 @@ footer {
         <div class="card-icon">⌘</div>
         <h3>Technical Analytics</h3>
         <p>
-          Data Extraction & Transformation · Data Validation &
-          Reconciliation · Dashboard Development · Reporting Automation ·
-          Large Dataset Analysis · KPI Reporting
+          Data Extraction & Transformation · Data Validation & Reconciliation ·
+          Dashboard Development · Reporting Automation · Large Dataset Analysis ·
+          KPI Reporting
         </p>
       </article>
 
@@ -874,11 +366,10 @@ footer {
         <div class="card-icon">▤</div>
         <h3>FP&A & Business Partnering</h3>
         <p>
-          Budgeting & Forecasting · Annual Operating Plan (AOP) ·
-          Variance Analysis · OpEx & Cost Management · Scenario &
-          Sensitivity Modeling · Stakeholder Partnership · Executive &
-          Board Reporting · Three-Statement Financial Modeling ·
-          Process Improvement
+          Budgeting & Forecasting · Annual Operating Plan (AOP) · Variance Analysis ·
+          OpEx & Cost Management · Scenario & Sensitivity Modeling · Stakeholder &
+          Cross-Functional Partnership · Executive & Board Reporting · Financial
+          Modeling (including Three-Statement) · Process Improvement
         </p>
       </article>
 
@@ -886,223 +377,257 @@ footer {
         <div class="card-icon">♧</div>
         <h3>Leadership & Mentorship</h3>
         <p>
-          Guiding a team of 3 junior analysts · Mentoring 2 interns ·
-          Knowledge Sharing · Work Review & Guidance · Team Development ·
-          Cross-Functional Collaboration
+          Team management · Work allocation · Deliverable reviews ·
+          Functional coordination · Analyst development · Knowledge sharing ·
+          Mentoring and supporting early-career talent
         </p>
       </article>
-
     </div>
   </div>
 </section>
 
 <!-- TOOLS -->
-
 <section class="section" id="tools">
   <div class="container">
-
     <div class="section-heading reveal">
       <span class="eyebrow">MY DIGITAL WORKBENCH</span>
       <h2>Tools & <span class="accent">Technology</span></h2>
       <p>
-        A broad toolkit supporting financial planning, revenue
-        intelligence, analytics and collaboration.
+        The platforms and technologies I work with across finance,
+        procurement, revenue operations, analytics and collaboration.
       </p>
     </div>
 
     <div class="tools-grid">
-
       <div class="tool-group reveal">
         <h3>01 / ERP, Finance & Procurement</h3>
         <div class="tool-tags">
-          <span>Sage Intacct</span>
-          <span>NetSuite</span>
-          <span>Coupa</span>
-          <span>Zip</span>
-          <span>Adaptive</span>
-          <span>Pigment</span>
+          <span>Sage Intacct</span><span>NetSuite</span><span>Coupa</span>
+          <span>Zip</span><span>Adaptive</span><span>Pigment</span>
         </div>
       </div>
 
       <div class="tool-group reveal">
         <h3>02 / CRM & Revenue Systems</h3>
         <div class="tool-tags">
-          <span>Salesforce</span>
-          <span>Microsoft Dynamics CRM</span>
+          <span>Salesforce</span><span>Microsoft Dynamics CRM</span>
         </div>
       </div>
 
       <div class="tool-group reveal">
         <h3>03 / Business Intelligence & Data</h3>
         <div class="tool-tags">
-          <span>Tableau</span>
-          <span>Power BI</span>
-          <span>Snowflake</span>
-          <span>SQL</span>
-          <span>Python</span>
+          <span>Tableau</span><span>Power BI</span><span>Snowflake</span>
+          <span>SQL</span><span>Python</span>
         </div>
       </div>
 
       <div class="tool-group reveal">
         <h3>04 / Productivity & Collaboration</h3>
         <div class="tool-tags">
-          <span>MS Office</span>
-          <span>Advanced Excel</span>
-          <span>Google Suite</span>
-          <span>Slack</span>
-          <span>Microsoft Teams</span>
-          <span>Jira</span>
-          <span>Confluence</span>
-          <span>Navan</span>
-          <span>Smartsheet</span>
+          <span>MS Office</span><span>Advanced Excel</span>
+          <span>Google Suite</span><span>Slack</span>
+          <span>Microsoft Teams</span><span>Jira</span>
+          <span>Confluence</span><span>Navan</span><span>Smartsheet</span>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- ACHIEVEMENTS -->
-
+<!-- KEY ACHIEVEMENTS -->
 <section class="section achievements" id="achievements">
   <div class="container">
-
     <div class="section-heading reveal">
-      <span class="eyebrow">THE JOURNEY SO FAR</span>
-      <h2>Experience & <span class="accent">Impact</span></h2>
+      <span class="eyebrow">THE VALUE I BRING</span>
+      <h2>Key <span class="accent">Achievements</span></h2>
       <p>
-        A snapshot of professional experience, team contribution
-        and mentorship.
+        Professional milestones reflecting experience, analytical breadth,
+        team leadership and people development.
       </p>
     </div>
 
     <div class="stats-grid">
-
       <div class="stat-card reveal">
-        <div class="stat-number" data-target="6" data-suffix="+">0</div>
-        <p>Years of Professional Experience</p>
+        <div class="stat-number" data-count="6" data-suffix="+">0</div>
+        <h3>Years of Experience</h3>
+        <p>Across finance, FP&A and revenue analytics.</p>
       </div>
-
       <div class="stat-card reveal">
-        <div class="stat-number" data-target="3">0</div>
-        <p>Junior Analysts Guided</p>
+        <div class="stat-number" data-count="3">0</div>
+        <h3>Junior Analysts</h3>
+        <p>Managed, guided and supported in their work.</p>
       </div>
-
       <div class="stat-card reveal">
-        <div class="stat-number" data-target="2">0</div>
-        <p>Interns Mentored</p>
+        <div class="stat-number" data-count="2">0</div>
+        <h3>Interns Mentored</h3>
+        <p>Supported through learning and professional development.</p>
       </div>
-
     </div>
 
-    <p class="achievement-note">
-      Beyond the numbers: financial analysis, revenue visibility,
-      reporting improvements, stakeholder support and team development.
-    </p>
+    <div class="achievement-list">
+      <article class="achievement-item reveal">
+        <span class="mark">✦</span>
+        <h3>Revenue Performance Expertise</h3>
+        <p>
+          Developed broad expertise across subscription revenue metrics,
+          including ARR, MRR, ACV, TCV, renewals, churn, retention,
+          expansion and revenue forecasting.
+        </p>
+      </article>
 
+      <article class="achievement-item reveal">
+        <span class="mark">✦</span>
+        <h3>Strategic FP&A Capability</h3>
+        <p>
+          Built a professional capability spanning budgeting, forecasting,
+          AOP, variance analysis, cost management, scenario modeling
+          and executive reporting.
+        </p>
+      </article>
+
+      <article class="achievement-item reveal">
+        <span class="mark">✦</span>
+        <h3>Analytics & Reporting Capability</h3>
+        <p>
+          Combined data extraction, validation, reconciliation,
+          dashboard development, reporting automation and KPI analysis
+          in support of financial visibility.
+        </p>
+      </article>
+
+      <article class="achievement-item reveal">
+        <span class="mark">✦</span>
+        <h3>People Leadership & Development</h3>
+        <p>
+          Taken responsibility for leading and managing a team of
+          three junior analysts, while also mentoring two interns
+          and supporting their development.
+        </p>
+      </article>
+    </div>
+
+    <p class="achievement-footnote">
+      Additional quantified business outcomes and specific project achievements
+      can be added when their verified results are available.
+    </p>
   </div>
 </section>
 
 <!-- LEADERSHIP -->
-
-<section class="section" id="leadership">
+<section class="section leadership" id="leadership">
   <div class="container">
-
     <div class="section-heading reveal">
-      <span class="eyebrow">COLLABORATION & DEVELOPMENT</span>
-      <h2>Leadership & <span class="accent">Mentorship</span></h2>
+      <span class="eyebrow">LEADERSHIP IS MORE THAN A TITLE</span>
+      <h2>Leading People. <span class="accent">Growing Potential.</span></h2>
       <p>
-        Creating value through collaboration, knowledge sharing
-        and supporting the growth of others.
+        Combining hands-on team management with functional leadership,
+        collaboration and mentorship.
       </p>
     </div>
 
     <div class="leadership-grid">
-
       <article class="leadership-card reveal">
-        <div class="big-number">03</div>
-        <h3>Guiding Junior Analysts</h3>
+        <div class="number">03</div>
+        <h3>Junior Analysts</h3>
         <p>
-          Supporting a team of three junior analysts through
-          collaboration, work guidance, knowledge sharing and
-          analytical development.
+          Lead and manage a team of three junior analysts, combining
+          work allocation, coordination, deliverable reviews and
+          ongoing guidance.
         </p>
       </article>
 
       <article class="leadership-card reveal">
-        <div class="big-number">02</div>
-        <h3>Mentoring Interns</h3>
+        <div class="number">02</div>
+        <h3>Interns Mentored</h3>
         <p>
-          Mentored two interns, helping them learn, navigate
-          responsibilities and build confidence in their work.
+          Mentored two interns, supporting their learning, helping
+          them navigate responsibilities and encouraging their
+          professional development.
         </p>
       </article>
+    </div>
 
+    <div class="leadership-details">
+      <div class="leadership-detail reveal">
+        <strong>Work Allocation & Coordination</strong>
+        <span>Aligning responsibilities, priorities and deliverables.</span>
+      </div>
+      <div class="leadership-detail reveal">
+        <strong>Review & Guidance</strong>
+        <span>Reviewing work and supporting quality and accuracy.</span>
+      </div>
+      <div class="leadership-detail reveal">
+        <strong>Functional Leadership</strong>
+        <span>Coordinating activities and helping the team stay aligned.</span>
+      </div>
+      <div class="leadership-detail reveal">
+        <strong>Mentorship & Development</strong>
+        <span>Sharing knowledge and helping junior talent grow.</span>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- APPROACH -->
-
-<section class="section approach">
+<section class="section" id="approach">
   <div class="container">
-
     <div class="section-heading reveal">
-      <span class="eyebrow">MY WORKING PHILOSOPHY</span>
+      <span class="eyebrow">MY PROFESSIONAL PHILOSOPHY</span>
       <h2>How I <span class="accent">Think & Work</span></h2>
-      <p>
-        The principles that shape my approach to finance and business.
-      </p>
+      <p>A practical approach to turning financial information into business value.</p>
     </div>
 
     <div class="approach-grid">
-
       <div class="approach-item reveal">
-        <b>01</b>
-        <h3>Understand</h3>
-        <p>Start with the business context, objectives and underlying drivers.</p>
+        <b>01 / UNDERSTAND</b>
+        <h3>See the Business</h3>
+        <p>Start with objectives, context and the underlying business drivers.</p>
       </div>
-
       <div class="approach-item reveal">
-        <b>02</b>
-        <h3>Analyze</h3>
-        <p>Bring structure, accuracy and insight to complex financial data.</p>
+        <b>02 / ANALYZE</b>
+        <h3>Find the Insight</h3>
+        <p>Bring structure, accuracy and critical thinking to complex data.</p>
       </div>
-
       <div class="approach-item reveal">
-        <b>03</b>
-        <h3>Communicate</h3>
+        <b>03 / INFLUENCE</b>
+        <h3>Tell the Story</h3>
         <p>Translate findings into clear and meaningful business narratives.</p>
       </div>
-
       <div class="approach-item reveal">
-        <b>04</b>
-        <h3>Improve</h3>
-        <p>Look for smarter processes, stronger reporting and better outcomes.</p>
+        <b>04 / IMPROVE</b>
+        <h3>Create Progress</h3>
+        <p>Identify better processes, stronger reporting and opportunities to grow.</p>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- SIGNATURE BRAND STATEMENT -->
+<section class="brand-statement">
+  <div class="container reveal">
+    <span class="eyebrow">MY SIGNATURE APPROACH</span>
+    <h2>From financial data to <span class="accent">business direction.</span></h2>
+    <p>
+      I believe finance is at its most powerful when it goes beyond reporting
+      what happened — connecting the numbers, understanding the drivers
+      and helping shape what happens next.
+    </p>
+  </div>
+</section>
 
+<!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="container reveal">
     <span class="eyebrow">LET'S CONNECT</span>
-    <h2>Good insights start with <span class="accent">good conversations.</span></h2>
+    <h2>Let's turn insight into <span class="accent">impact.</span></h2>
     <p>
-      Interested in finance, analytics, business performance
-      or opportunities to collaborate? I'd be happy to connect.
+      Open to conversations around strategic finance, FP&A, revenue analytics,
+      business performance and opportunities to collaborate.
     </p>
-
     <div class="contact-links">
       <a class="btn btn-primary" href="mailto:snehatara1703@gmail.com">Email Me ↗</a>
-      <a class="btn btn-outline"
-         href="https://www.linkedin.com/in/snehavkarma"
-         target="_blank" rel="noopener noreferrer">
-         Connect on LinkedIn ↗
-      </a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/snehavkarma" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
     </div>
   </div>
 </section>
@@ -1110,79 +635,69 @@ footer {
 </main>
 
 <footer>
-  <div class="container">
-    © <span id="year"></span> Sneha Vishwakarma · Built with clarity, purpose & ambition.
-  </div>
+  © <span id="year"></span> Sneha Vishwakarma · Strategic Finance & Revenue Analytics
 </footer>
 
 <script>
 // Mobile navigation
-const menuToggle = document.getElementById('menuToggle');
-const navLinks = document.getElementById('navLinks');
+const toggle = document.getElementById("menuToggle");
+const nav = document.getElementById("navLinks");
 
-menuToggle.addEventListener('click', () => {
-  const isOpen = navLinks.classList.toggle('open');
-  menuToggle.setAttribute('aria-expanded', String(isOpen));
-  menuToggle.textContent = isOpen ? '×' : '☰';
+toggle.addEventListener("click", () => {
+  const open = nav.classList.toggle("open");
+  toggle.setAttribute("aria-expanded", String(open));
+  toggle.textContent = open ? "×" : "☰";
 });
 
-document.querySelectorAll('.nav-links a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.textContent = '☰';
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    nav.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.textContent = "☰";
   });
 });
 
-// Reveal sections as they enter the viewport
+// Reveal elements on scroll
 const revealObserver = new IntersectionObserver((entries, observer) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
+      entry.target.classList.add("visible");
       observer.unobserve(entry.target);
     }
   });
 }, { threshold: 0.12 });
 
-document.querySelectorAll('.reveal').forEach(element => {
-  revealObserver.observe(element);
-});
+document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
 
-// Animated number counters
-const counters = document.querySelectorAll('.stat-number');
-
+// Animated counters
 const counterObserver = new IntersectionObserver((entries, observer) => {
   entries.forEach(entry => {
     if (!entry.isIntersecting) return;
 
-    const element = entry.target;
-    const target = Number(element.dataset.target);
-    const suffix = element.dataset.suffix || '';
+    const el = entry.target;
+    const target = Number(el.dataset.count);
+    const suffix = el.dataset.suffix || "";
     const duration = 1500;
     const start = performance.now();
 
-    function updateCounter(now) {
+    function animate(now) {
       const progress = Math.min((now - start) / duration, 1);
       const eased = 1 - Math.pow(1 - progress, 3);
-      element.textContent = Math.floor(target * eased) + suffix;
+      el.textContent = Math.floor(target * eased) + suffix;
 
-      if (progress < 1) {
-        requestAnimationFrame(updateCounter);
-      } else {
-        element.textContent = target + suffix;
-      }
+      if (progress < 1) requestAnimationFrame(animate);
+      else el.textContent = target + suffix;
     }
 
-    requestAnimationFrame(updateCounter);
-    observer.unobserve(element);
+    requestAnimationFrame(animate);
+    observer.unobserve(el);
   });
 }, { threshold: 0.5 });
 
-counters.forEach(counter => counterObserver.observe(counter));
+document.querySelectorAll(".stat-number").forEach(el => counterObserver.observe(el));
 
-// Current footer year
-document.getElementById('year').textContent = new Date().getFullYear();
+// Footer year
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
-
 </body>
 </html>
